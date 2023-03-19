@@ -1,5 +1,7 @@
 # **Welcome to Assignment 2 Notes App SETU 2023**
 
+## **Current App Version: V5.0**
+
 ## *Author: Troy Barrett*
 
 ## *Student Number: 20098362*
